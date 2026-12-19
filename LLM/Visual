@@ -1,0 +1,70 @@
+**[0:00–0:04 | Hook]**
+
+Open with a cinematic 3D human brain floating inside a dark environment. Camera rapidly zooms into the brain. Transition into a futuristic neural network with glowing connections. Display text: **"INSIDE CHATGPT'S BRAIN"**.
+
+**[0:04–0:10 | Student analogy]**
+
+Show a student sitting at a desk with a huge textbook. He opens the book, reads a sentence and starts connecting different words with glowing lines. Use a close-up of the words being highlighted.
+
+**[0:10–0:17 | Transformer Architecture + Attention Mechanism]**
+
+Transform the textbook sentence into a digital AI interface. Show individual words floating separately, then animate connections between related words. Important words glow brighter while less relevant words fade. Show multiple words being processed simultaneously.
+
+Display labels: **TRANSFORMER ARCHITECTURE** and **ATTENTION MECHANISM**.
+
+**[0:17–0:20 | RNN vs Transformer]**
+
+Split the screen into two halves.
+
+Left: RNN — words moving through a single sequential pipeline, one after another.
+
+Right: Transformer — multiple words being processed simultaneously with connecting lines.
+
+Show a visual speed comparison without inventing benchmark numbers.
+
+**[0:20–0:27 | Token Generation]**
+
+Show a question entering a ChatGPT-style interface. The answer starts appearing one token at a time. Highlight each newly generated word as it appears. Use a fast typing animation, with the sentence gradually building on screen.
+
+Display text: **ONE TOKEN AT A TIME**.
+
+**[0:27–0:34 | Pre-training]**
+
+Show the student surrounded by thousands of books, documents and digital text. Pages fly towards a digital brain. Animate the brain learning patterns from the information.
+
+Display text: **PRE-TRAINING = LEARNING PATTERNS**.
+
+**[0:34–0:39 | Instruction Tuning]**
+
+Show a teacher giving the student different questions and instructions. The student initially gives a rough answer, then improves after receiving guidance. Transition to an AI interface following instructions correctly.
+
+Display text: **INSTRUCTION TUNING = LEARNING TO FOLLOW INSTRUCTIONS**.
+
+**[0:39–0:44 | RLHF]**
+
+Show three different AI-generated answers on a screen. A human evaluator compares them and selects the better response. Show a feedback signal travelling towards the AI brain, which gradually improves its responses.
+
+Display text: **RLHF = HUMAN FEEDBACK**.
+
+**[0:44–0:51 | Context Window]**
+
+Show the student trying to fit a huge hundred-page book onto a small desk. Pages start overflowing and some fall off. Match-cut to an AI context-window visual filling up with conversation messages and document text.
+
+Display a context meter gradually filling to its limit. Show some older information moving out of the visible context.
+
+Display text: **CONTEXT WINDOW LIMIT**.
+
+**[0:51–0:55 | LLM Summary]**
+
+Bring back the futuristic AI brain. Around it, display animated labels: Transformer, Attention, Tokens, Pre-training, Instruction Tuning, RLHF and Context Window. Connect all of them into one central neural network.
+
+Display text: **THIS IS HOW LLMs WORK**.
+
+**[0:55–1:03 | Course Promotion]**
+
+Transition into a premium cinematic showcase of The Bot Academy's LLM course. Show the course dashboard, lesson previews, technical architecture diagrams, coding demonstrations and practical learning modules. End with the website appearing in bold typography:
+
+**MASTER LLM FUNDAMENTALS.**
+**BUILD YOUR AI KNOWLEDGE.**
+
+**THEBOTACADEMY.IN**
